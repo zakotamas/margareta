@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margaréta – Presszó & Teke Klub</title>
+    <meta name="description" content="Margaréta Presszó és Kilencbábus Teke Klub. Egy hely, ahol a jó hangulat és a versenyszellem találkozik.">
+    
+    <!-- Google Fonts: Fraunces (modern serif címsorokhoz), Plus Jakarta Sans (törzsszöveghez), Barlow Condensed (sportos eredményekhez) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGÁCIÓ -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#fooldal" class="brand" aria-label="Margaréta kezdőlap">
+                <!-- Minimalista Margaréta SVG ikon -->
+                <svg class="daisy-icon" viewBox="0 0 64 64" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g fill="#FFFFFF">
+                        <ellipse cx="32" cy="12" rx="5" ry="11"/>
+                        <ellipse cx="32" cy="52" rx="5" ry="11"/>
+                        <ellipse cx="12" cy="32" rx="11" ry="5"/>
+                        <ellipse cx="52" cy="32" rx="11" ry="5"/>
+                        <ellipse cx="17.8" cy="17.8" rx="5" ry="11" transform="rotate(-45 17.8 17.8)"/>
+                        <ellipse cx="46.2" cy="46.2" rx="5" ry="11" transform="rotate(-45 46.2 46.2)"/>
+                        <ellipse cx="46.2" cy="17.8" rx="5" ry="11" transform="rotate(45 46.2 17.8)"/>
+                        <ellipse cx="17.8" cy="46.2" rx="5" ry="11" transform="rotate(45 17.8 46.2)"/>
+                    </g>
+                    <circle cx="32" cy="32" r="9" fill="#E8C75A"/>
+                </svg>
+                <div class="brand-text">
+                    <span class="brand-name">MARGARÉTA</span>
+                    <span class="brand-sub">Presszó & Teke Klub</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#fooldal" class="nav-link active">Kezdőlap</a>
+                <a href="#teke-klub" class="nav-link">Teke Klub</a>
+                <a href="#presszo" class="nav-link">Presszó & Itallap</a>
+                <a href="#esemenyek" class="nav-link">Események</a>
+                <a href="#galeria" class="nav-link">Galéria</a>
+                <a href="#kapcsolat" class="btn btn-sm btn-primary nav-cta">Pályafoglalás</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Menü megnyitása" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 1. HERO SZEKCIÓ -->
+    <section id="fooldal" class="hero">
+        <!-- Háttérvideó (fallback háttérképpel) -->
+        <div class="hero-media">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1920&q=80">
+                <!-- Cseréld le a saját 10-15 mp-es hangulatvideódra -->
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-friends-clinking-glasses-in-a-pub-42653-large.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-content reveal">
+            <div class="hero-badge">
+                <span class="dot"></span> Kilencbábus Teke & Közösségi Presszó
+            </div>
+            <h1 class="hero-title">MARGARÉTA</h1>
+            <p class="hero-subtitle">Egy hely, ahol a jó hangulat és a versenyszellem találkozik.</p>
+            
+            <div class="hero-actions">
+                <a href="#bemutatkozas" class="btn btn-primary">Fedezd fel a Margarétát!</a>
+                <a href="#teke-klub" class="btn btn-outline">Tekézés és versenyek</a>
+            </div>
+
+            <!-- Gyors infó sáv a Hero alján -->
+            <div class="hero-quick-info">
+                <div class="info-pill">
+                    <span class="info-label">Nyitva ma:</span>
+                    <span class="info-value">14:00 – 23:00</span>
+                </div>
+                <div class="info-pill">
+                    <span class="info-label">Pályák:</span>
+                    <span class="info-value">2 sávos automata kilencbábus</span>
+                </div>
+                <div class="info-pill">
+                    <span class="info-label">Foglalás:</span>
+                    <a href="tel:+36301234567" class="info-value highlight">+36 30 123 4567</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. BEMUTATKOZÁS – TÖBB MINT EGY PRESSZÓ -->
+    <section id="bemutatkozas" class="section section-cream">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrap reveal">
+                    <img src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=900&q=80" alt="Margaréta Presszó hangulatos belső tere" class="about-img" loading="lazy">
+                    <div class="experience-card">
+                        <span class="exp-number">9</span>
+                        <span class="exp-text">Bábus<br>Hagyomány</span>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <span class="eyebrow">Rólunk</span>
+                    <h2 class="section-title">Több mint egy hely.<br>Egy közösség.</h2>
+                    <p class="lead-text">
+                        A Margaréta nem csupán egy presszó. Egy hely, ahol a baráti beszélgetések, a jó hangulat és a sport szeretete találkozik.
+                    </p>
+                    <p>
+                        Legyen szó egy kellemes délutáni kikapcsolódásról, egy izgalmas tekepartiról vagy egy komoly versenyről, nálunk minden alkalom különleges. Várunk szeretettel, akár egy italra érkezel, akár a bábuk közé szeretnél csapni!
+                    </p>
+                    <div class="about-cta">
+                        <a href="#presszo" class="btn btn-dark">Ismerj meg minket!</a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" class="fb-link">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                            Kövess minket Facebookon
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. HÁROM FŐ SZOLGÁLTATÁS -->
+            <div class="services-header reveal">
+                <span class="eyebrow">Mit kínál a Margaréta?</span>
+                <h2 class="section-title">Három élmény egy fedél alatt</h2>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card reveal">
+                    <span class="service-num">01</span>
+                    <h3>Presszó</h3>
+                    <p>Egy kellemes hely, ahol kikapcsolódhatsz, találkozhatsz az ismerősökkel, és élvezheted a vendégszerető hangulatot.</p>
+                    <a href="#presszo" class="card-link">Itallap megtekintése &rarr;</a>
+                </article>
+
+                <article class="service-card featured reveal">
+                    <span class="service-num">02</span>
+                    <h3>Tekepálya</h3>
+                    <p>Próbáld ki magad a pályán! Akár baráti játékra érkezel, akár komolyabban űzöd a tekét, nálunk megtalálod a helyed.</p>
+                    <a href="#teke-klub" class="card-link">Pályainformációk &rarr;</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <span class="service-num">03</span>
+                    <h3>Versenyek és rendezvények</h3>
+                    <p>Rendszeres tekeversenyek, izgalmas mérkőzések, közösségi események és felejthetetlen pillanatok.</p>
+                    <a href="#esemenyek" class="card-link">Közelgő események &rarr;</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. A TEKE KLUB – KILENCBÁBUS TEKE & EREDMÉNYKÖZPONT -->
+    <section id="teke-klub" class="section section-green">
+        <div class="container">
+            <div class="section-header-split reveal">
+                <div>
+                    <span class="eyebrow eyebrow-gold">Sport & Hagyomány</span>
+                    <h2 class="section-title text-white">A Teke Klub</h2>
+                </div>
+                <p class="text-light max-w-md">
+                    Nálunk a klasszikus, <strong>kilencbábus sportteke</strong> hagyományai élnek tovább. Modern automata állítóberendezéssel, versenyszabványos sávokkal és valódi klubélettel várjuk az amatőr és igazolt játékosokat.
+                </p>
+            </div>
+
+            <!-- Pálya jellemzők & Játékformák -->
+            <div class="bowling-info-grid reveal">
+                <div class="bowling-card">
+                    <h4>A Pályáról</h4>
+                    <ul class="check-list">
+                        <li>2 sávos, profi minőségű kilencbábus (Asphalt/műanyag borítású) pálya</li>
+                        <li>Digitális eredményjelző rendszer és automata bábuállító</li>
+                        <li>Különálló játékostér és közvetlen kiszolgálás a pultból</li>
+                        <li>Saját golyókészlet (kis és nagy méretű lyuk nélküli tekegolyók)</li>
+                    </ul>
+                </div>
+
+                <div class="bowling-card">
+                    <h4>Elérhető Játékformák</h4>
+                    <ul class="check-list">
+                        <li><strong>Teli játék:</strong> Minden gurításnál mind a 9 bábu áll</li>
+                        <li><strong>Tarolás:</strong> A maradék bábuk letakarítása</li>
+                        <li><strong>120 vegyes gurítás:</strong> Hivatalos versenyszabályzat szerint</li>
+                        <li><strong>Baráti / Céges háziversenyek:</strong> Egyedi lebonyolítással</li>
+                    </ul>
+                </div>
+
+                <div class="bowling-card highlight-box">
+                    <h4>Pályafoglalás & Díjak</h4>
+                    <p class="price-tag">3 500 Ft <span>/ óra / pálya</span></p>
+                    <p class="small-note">Tiszta, váltócipő használata kötelező a pályán!</p>
+                    <a href="#kapcsolat" class="btn btn-primary w-full">Időpont foglalása</a>
+                </div>
+            </div>
+
+            <!-- EREDMÉNYKÖZPONT ÉS RANGLISTA -->
+            <div class="scoreboard-wrapper reveal" id="eredmenykozpont">
+                <div class="scoreboard-header">
+                    <div>
+                        <span class="badge-sport">ÉLŐ ADATBÁZIS</span>
+                        <h3>Eredményközpont & Ranglista</h3>
+                    </div>
+
+                    <!-- Szűrők -->
+                    <div class="filter-controls">
+                        <select id="filter-year" aria-label="Év szűrése" class="sport-select">
+                            <option value="2026">2026-os szezon</option>
+                            <option value="2025">2025-ös szezon</option>
+                        </select>
+
+                        <select id="filter-tournament" aria-label="Verseny szűrése" class="sport-select">
+                            <option value="all">Összes verseny</option>
+                            <option value="oszi-kupa">Margaréta Őszi Kupa</option>
+                            <option value="varosi-bajnoksag">Városi Amatőr Bajnokság</option>
+                            <option value="tavaszi-nyito">Tavaszi Nyitóverseny</option>
+                        </select>
+
+                        <div class="toggle-group" role="group" aria-label="Eredmény típusa">
+                            <button type="button" class="toggle-btn active" data-type="egyeni">Egyéni</button>
+                            <button type="button" class="toggle-btn" data-type="csapat">Csapat</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Táblázat -->
+                <div class="table-responsive">
+                    <table class="sport-table">
+                        <thead>
+                            <tr>
+                                <th>Helyezés</th>
+                                <th id="col-name-header">Versenyző</th>
+                                <th>Verseny</th>
+                                <th>Teli / Tarolás</th>
+                                <th class="text-right">Pontszám (Fa)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="leaderboard-body">
+                            <!-- JS tölti fel dinamikusan -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Korábbi versenyek gyors-archívuma -->
+                <div class="past-tournaments">
+                    <h4>Lezajlott versenyek jegyzőkönyvei:</h4>
+                    <div class="tournament-pills">
+                        <button class="t-pill" data-select-tour="oszi-kupa">🏆 2026 Őszi Tekekupa (Győztes: Kovács Péter - 582 fa)</button>
+                        <button class="t-pill" data-select-tour="varosi-bajnoksag">🎳 Városi Amatőr Bajnokság IV. forduló</button>
+                        <button class="t-pill" data-select-tour="tavaszi-nyito">🌼 Margaréta Tavaszi Nyitó 2026</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. A PRESSZÓ – HANGULAT ÉS DIGITÁLIS ITALLAP -->
+    <section id="presszo" class="section section-cream">
+        <div class="container">
+            <div class="presszo-intro reveal">
+                <span class="eyebrow">Vendéglátás</span>
+                <h2 class="section-title">A Presszó & Itallap</h2>
+                <p class="max-w-2xl">
+                    A Margaréta története az egyszerű, őszinte vendégszeretetre épül. Frissen főzött kávéval, jéghideg csapolt sörökkel, válogatott borokkal és barátságos kiszolgálással várunk minden betérőt – akár meccset nézni, akár beszélgetni érkezel.
+                </p>
+            </div>
+
+            <!-- Digitális Itallap Kategória Fülek -->
+            <div class="menu-container reveal">
+                <div class="menu-tabs" role="tablist">
+                    <button class="menu-tab active" data-category="kavek">Kávék</button>
+                    <button class="menu-tab" data-category="uditok">Üdítők</button>
+                    <button class="menu-tab" data-category="sorok">Sörök</button>
+                    <button class="menu-tab" data-category="borok">Borok</button>
+                    <button class="menu-tab" data-category="roviditalok">Röviditalok</button>
+                    <button class="menu-tab" data-category="egyeb">Egyéb italok</button>
+                </div>
+
+                <div class="menu-grid" id="menu-items-container">
+                    <!-- JS tölti be a kiválasztott kategória tételeit -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ESEMÉNYEK ÉS HÍREK -->
+    <section id="esemenyek" class="section section-anthracite">
+        <div class="container">
+            <div class="section-header-split reveal">
+                <div>
+                    <span class="eyebrow eyebrow-gold">A Margaréta élete</span>
+                    <h2 class="section-title text-white">Események és Hírek</h2>
+                </div>
+                <a href="https://facebook.com" target="_blank" rel="noopener" class="btn btn-outline">Összes poszt Facebookon</a>
+            </div>
+
+            <div class="news-grid">
+                <!-- Hír 1 -->
+                <article class="news-card reveal">
+                    <div class="news-img-wrap">
+                        <span class="news-tag">Versenybeszámoló</span>
+                        <img src="https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?auto=format&fit=crop&w=800&q=80" alt="Őszi tekeverseny" loading="lazy">
+                    </div>
+                    <div class="news-body">
+                        <time datetime="2026-10-24" class="news-date">2026. október 24.</time>
+                        <h3>Fantasztikus hangulatban zajlott az őszi tekeverseny!</h3>
+                        <p>Rekordszámú nevezővel és elképesztő utolsó gurításokkal zárult az idei Őszi Kupa. Kovács Péter 582 fás teljesítménnyel vitte el a vándorserleget.</p>
+                        <div class="news-footer">
+                            <a href="#eredmenykozpont" class="news-read-more">Eredmények megtekintése &rarr;</a>
+                            <button class="share-btn" data-share-title="Fantasztikus hangulatban zajlott az őszi tekeverseny!" aria-label="Megosztás">
+                                Megosztás
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Hír 2 -->
+                <article class="news-card reveal">
+                    <div class="news-img-wrap">
+                        <span class="news-tag badge-upcoming">Közelgő program</span>
+                        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" alt="Baráti este a Margarétában" loading="lazy">
+                    </div>
+                    <div class="news-body">
+                        <time datetime="2026-11-28" class="news-date">2026. november 28. • 18:00</time>
+                        <h3>Mikulás-váró Páros Amatőr Teke Est</h3>
+                        <p>Hozd el a párod vagy egy barátodat, és mérjétek össze tudásotokat egy kötetlen, vidám hangulatú páros versenyen! Nevezés a pultnál.</p>
+                        <div class="news-footer">
+                            <a href="#kapcsolat" class="news-read-more">Nevezés / Foglalás &rarr;</a>
+                            <button class="share-btn" data-share-title="Mikulás-váró Páros Amatőr Teke Est" aria-label="Megosztás">
+                                Megosztás
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Hír 3 -->
+                <article class="news-card reveal">
+                    <div class="news-img-wrap">
+                        <span class="news-tag">Közlemény</span>
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" alt="Ünnepi nyitvatartás" loading="lazy">
+                    </div>
+                    <div class="news-body">
+                        <time datetime="2026-11-10" class="news-date">2026. november 10.</time>
+                        <h3>Téli nyitvatartás és megújult forró ital kínálat</h3>
+                        <p>Megérkeztek a téli esték kedvencei: fűszeres forralt borral, kézműves teákkal és meghosszabbított hétvégi nyitvatartással várunk benneteket.</p>
+                        <div class="news-footer">
+                            <a href="#presszo" class="news-read-more">Itallap megnyitása &rarr;</a>
+                            <button class="share-btn" data-share-title="Megújult téli kínálat a Margarétában" aria-label="Megosztás">
+                                Megosztás
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOTÓGALÉRIA – AZ IGAZI PILLANATOK -->
+    <section id="galeria" class="section section-cream">
+        <div class="container">
+            <div class="gallery-header reveal">
+                <span class="eyebrow">Képekben</span>
+                <h2 class="section-title">Az igazi pillanatok</h2>
+                
+                <div class="gallery-filters" role="group" aria-label="Galéria szűrése">
+                    <button class="gal-filter active" data-filter="all">Összes</button>
+                    <button class="gal-filter" data-filter="tekepalya">Tekepálya</button>
+                    <button class="gal-filter" data-filter="versenyek">Versenyek</button>
+                    <button class="gal-filter" data-filter="dijatadok">Díjátadók</button>
+                    <button class="gal-filter" data-filter="csapatok">Csapatok</button>
+                    <button class="gal-filter" data-filter="presszo">Presszó</button>
+                    <button class="gal-filter" data-filter="rendezvenyek">Rendezvények</button>
+                </div>
+            </div>
+
+            <div class="gallery-grid" id="gallery-grid">
+                <figure class="gallery-item reveal" data-category="tekepalya">
+                    <img src="https://images.unsplash.com/photo-1538511059256-46e76f17f268?auto=format&fit=crop&w=800&q=80" alt="Kilencbábus tekepálya" loading="lazy">
+                    <figcaption><span>Tekepálya</span> – Esti fények a sávokon</figcaption>
+                </figure>
+                <figure class="gallery-item reveal" data-category="presszo">
+                    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="A Margaréta pultja" loading="lazy">
+                    <figcaption><span>Presszó</span> – A pult és a vendégtér</figcaption>
+                </figure>
+                <figure class="gallery-item reveal" data-category="versenyek">
+                    <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=80" alt="Verseny izgalmai" loading="lazy">
+                    <figcaption><span>Versenyek</span> – Döntő pillanatok</figcaption>
+                </figure>
+                <figure class="gallery-item reveal" data-category="csapatok">
+                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="Margaréta Teke Csapat" loading="lazy">
+                    <figcaption><span>Csapatok</span> – A hazai gárda</figcaption>
+                </figure>
+                <figure class="gallery-item reveal" data-category="dijatadok">
+                    <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=800&q=80" alt="Kupa átadás" loading="lazy">
+                    <figcaption><span>Díjátadók</span> – Az Őszi Kupa dobogósai</figcaption>
+                </figure>
+                <figure class="gallery-item reveal" data-category="rendezvenyek">
+                    <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=80" alt="Közösségi rendezvény" loading="lazy">
+                    <figcaption><span>Rendezvények</span> – Péntek esti összejövetel</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. KAPCSOLAT, NYITVATARTÁS ÉS TÉRKÉP -->
+    <footer id="kapcsolat" class="footer section-green">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Oszlop 1: Márka & Közvetlen kapcsolat -->
+                <div class="footer-col">
+                    <div class="brand footer-brand">
+                        <svg class="daisy-icon" viewBox="0 0 64 64" width="32" height="32" fill="none">
+                            <g fill="#FFFFFF">
+                                <ellipse cx="32" cy="12" rx="5" ry="11"/><ellipse cx="32" cy="52" rx="5" ry="11"/>
+                                <ellipse cx="12" cy="32" rx="11" ry="5"/><ellipse cx="52" cy="32" rx="11" ry="5"/>
+                                <ellipse cx="17.8" cy="17.8" rx="5" ry="11" transform="rotate(-45 17.8 17.8)"/>
+                                <ellipse cx="46.2" cy="46.2" rx="5" ry="11" transform="rotate(-45 46.2 46.2)"/>
+                                <ellipse cx="46.2" cy="17.8" rx="5" ry="11" transform="rotate(45 46.2 17.8)"/>
+                                <ellipse cx="17.8" cy="46.2" rx="5" ry="11" transform="rotate(45 17.8 46.2)"/>
+                            </g>
+                            <circle cx="32" cy="32" r="9" fill="#E8C75A"/>
+                        </svg>
+                        <div class="brand-text">
+                            <span class="brand-name">MARGARÉTA</span>
+                            <span class="brand-sub">Presszó & Teke Klub</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">
+                        Pályafoglalás, asztalfoglalás vagy rendezvényszervezés? Hívj minket közvetlenül nyitvatartási időben!
+                    </p>
+                    <div class="contact-buttons">
+                        <a href="tel:+36301234567" class="btn btn-primary w-full">📞 +36 30 123 4567</a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" class="btn btn-outline w-full">Facebook oldalunk</a>
+                    </div>
+                </div>
+
+                <!-- Oszlop 2: Nyitvatartás -->
+                <div class="footer-col">
+                    <h4>Nyitvatartás</h4>
+                    <ul class="hours-list">
+                        <li><span>Hétfő – Csütörtök</span> <strong>14:00 – 22:00</strong></li>
+                        <li><span>Péntek</span> <strong>14:00 – 00:00</strong></li>
+                        <li><span>Szombat</span> <strong>12:00 – 00:00</strong></li>
+                        <li><span>Vasárnap</span> <strong>14:00 – 21:00</strong></li>
+                    </ul>
+                    <p class="address-line">📍 <strong>Cím:</strong> 8960 Lenti, Margaréta utca 12.</p>
+                </div>
+
+                <!-- Oszlop 3: Google Térkép -->
+                <div class="footer-col map-col">
+                    <h4>Helyszín & Útvonaltervezés</h4>
+                    <div class="map-frame">
+                        <iframe 
+                            title="Margaréta Presszó és Teke Klub térkép"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=16.5300%2C46.6180%2C16.5520%2C46.6300&amp;layer=mapnik" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <a href="https://maps.google.com" target="_blank" rel="noopener" class="map-link">Megnyitás Google Térképen &rarr;</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Margaréta Presszó és Teke Klub. Minden jog fenntartva.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL A GALÉRIÁHOZ -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Bezárás">&times;</button>
+        <img src="" alt="" id="lightbox-img">
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
